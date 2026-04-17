@@ -43,5 +43,4 @@ for detection in detections:
         if cv2.waitKey(10000) & 0xFF == ord("q"):
             break
 
-# uncomment the following line to detect and save the annotated image without visualizing it
-# results = detector(img_path, save=True)
+results = detector(img_path, save=True)
